@@ -12,3 +12,12 @@ updates:
     # gives the community time to spot a compromised release
     cooldown:
       default-days: 7
+      # my own security kit: releases are reviewed by me before they are
+      # tagged, so its pull requests come without the wait
+      exclude:
+        - "Gilbert-1705/security-kit*"
+    groups:
+      # both central workflows of the security kit in one pull request
+      security-kit:
+        patterns:
+          - "Gilbert-1705/security-kit*"
